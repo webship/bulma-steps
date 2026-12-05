@@ -325,7 +325,15 @@ components, their states and their waits.
   the next step says whether the component closed, so a dialog the page keeps
   open is checked the same way.
 - **No fixed sleeps.** A step waits at most `minWaitTime.page` (at least 10
-  seconds); a spinner and a progress bar at most 30. The page is looked at
+  seconds); a spinner and a progress bar at most 30. `Then I should see a
+  loading spinner` waits for an `is-loading` element (or a `.loader`) to
+  appear, and its "not" form for all of them to go.
+- **A loading state the click's own wait swallows.** webship-js's `When I press
+  "..."` lets the page settle after the click, and waits for the page's pending
+  timeouts. A page whose whole loading runs on a chain of short timeouts can be
+  done before the next step looks: the demo's upload keeps its button loading
+  for about eight seconds, with the progress bar driven by the page's own
+  interval timer, as a real upload would. The page is looked at
   every 50 milliseconds from Node.js, never with a timer of the page (webship-js
   counts those as pending work), and nothing is put into the page before its
   own scripts.

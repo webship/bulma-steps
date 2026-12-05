@@ -81,14 +81,24 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // The upload's progress: a click on its button fills the progress bar step by step.
+  // The upload's progress: a click on its button shows the button loading (is-loading) for as long as an upload of
+  // the readings takes, about eight seconds, while the page's own interval timer fills the progress bar step by step
+  // to 100%; then the button stops loading. An interval, not a chain of timeouts: a test tool that waits for the
+  // page's pending timeouts after a click would otherwise wait through the whole upload and never see it loading.
   (document.querySelectorAll('[data-progress]') || []).forEach(($button) => {
     $button.addEventListener('click', () => {
+      if ($button.classList.contains('is-loading')) return;
       const $bar = document.getElementById($button.dataset.progress);
       let v = 0;
+      $bar.value = 0;
+      $bar.textContent = '0%';
       $button.classList.add('is-loading');
-      const tick = () => { v += 20; $bar.value = v; $bar.textContent = `${v}%`; if (v < 100) setTimeout(tick, 300); else $button.classList.remove('is-loading'); };
-      setTimeout(tick, 300);
+      const timer = setInterval(() => {
+        v += 5;
+        $bar.value = v;
+        $bar.textContent = `${v}%`;
+        if (v >= 100) { clearInterval(timer); $button.classList.remove('is-loading'); }
+      }, 400);
     });
   });
 });
