@@ -10,7 +10,8 @@
 // The scenarios leave the site as they found it (it is static: every change
 // lives in the browser of the scenario). They carry the tag @must-fail, which
 // the default run of cucumber.js leaves out. MUST_FAIL_TAGS narrows the run:
-// MUST_FAIL_TAGS="@must-fail and not @v1" for the Bulma 0.9 pages.
+// MUST_FAIL_TAGS="@must-fail and not @v1" for the Bulma 0.9 pages (the default leaves out the 0.9
+// pages' own, @v09).
 //
 // Usage: node tests/check-must-fail.js   (the site of cucumber.js must be up)
 
@@ -26,7 +27,7 @@ fs.rmSync(report, { force: true });
 spawnSync('npx', ['cucumber-js', '--config', 'cucumber.js'], {
   cwd: root,
   stdio: ['ignore', 'ignore', 'inherit'],
-  env: { ...process.env, FEATURES: features.join(','), CUCUMBER_TAGS: process.env.MUST_FAIL_TAGS || '@must-fail', REPORT_NAME: 'must-fail', COMPONENT_WAIT_MS: process.env.COMPONENT_WAIT_MS || '3000', WEBSHIP_REPORT_DISABLE: '1', WEBSHIP_SCREENSHOT_ON_FAILED: 'false' },
+  env: { ...process.env, FEATURES: features.join(','), CUCUMBER_TAGS: process.env.MUST_FAIL_TAGS || '@must-fail and not @v09', REPORT_NAME: 'must-fail', COMPONENT_WAIT_MS: process.env.COMPONENT_WAIT_MS || '3000', WEBSHIP_REPORT_DISABLE: '1', WEBSHIP_SCREENSHOT_ON_FAILED: 'false' },
 });
 
 if (!fs.existsSync(report)) {
