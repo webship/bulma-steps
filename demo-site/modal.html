@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dialogs | Webship Field Station</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="vendor/bulma-1.0.4/css/bulma.min.css">
+  <script src="js/demo.js" defer></script>
+</head>
+<body>
+<nav class="navbar is-primary" role="navigation" aria-label="Main navigation">
+  <div class="navbar-brand">
+    <a class="navbar-item" href="index.html"><strong>Webship Field Station</strong></a>
+    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="mainMenu">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </a>
+  </div>
+  <div id="mainMenu" class="navbar-menu">
+    <div class="navbar-start"><a class="navbar-item" href="navbar.html">Navigation bar</a><a class="navbar-item" href="dropdown.html">Drop-down menus</a><a class="navbar-item" href="modal.html">Dialogs</a><a class="navbar-item" href="tabs.html">Tabs</a><a class="navbar-item" href="notification.html">Notifications and messages</a><a class="navbar-item" href="form.html">Forms</a><a class="navbar-item" href="pagination.html">Pagination and breadcrumb</a><a class="navbar-item" href="loading.html">Loading</a></div>
+  </div>
+</nav>
+<section class="section"><div class="container">
+<h1 class="title">Dialogs</h1>
+<div class="buttons">
+  <button class="button is-primary js-modal-trigger" data-target="noteModal">Write a note</button>
+  <button class="button js-modal-trigger" data-target="imageModal">Show the map</button>
+  <button class="button is-warning js-modal-trigger" data-target="staticModal">Close the gate</button>
+</div>
+<div id="noteModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="noteTitle">
+  <div class="modal-background"></div>
+  <div class="modal-card">
+    <header class="modal-card-head"><p class="modal-card-title" id="noteTitle">New note</p><button class="delete" aria-label="close"></button></header>
+    <section class="modal-card-body"><p class="mb-3">Write down what you saw today.</p><label class="label" for="noteText">Note</label><textarea class="textarea" id="noteText">The first frost on the meadow.</textarea></section>
+    <footer class="modal-card-foot"><div class="buttons"><button class="button is-success">Save note</button><button class="button">Cancel</button></div></footer>
+  </div>
+</div>
+<div id="imageModal" class="modal" role="dialog" aria-modal="true" aria-label="The station map">
+  <div class="modal-background"></div>
+  <div class="modal-content"><div class="box"><p>The station map: the house, the mast, the jetty.</p></div></div>
+  <button class="modal-close is-large" aria-label="close"></button>
+</div>
+<div id="staticModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="staticTitle" data-static>
+  <div class="modal-background"></div>
+  <div class="modal-card">
+    <header class="modal-card-head"><p class="modal-card-title" id="staticTitle">Close the gate?</p></header>
+    <section class="modal-card-body">The gate stays open until you choose.</section>
+    <footer class="modal-card-foot"><div class="buttons"><button class="button is-danger">Close it</button><button class="button">Leave it open</button></div></footer>
+  </div>
+</div>
+</div></section>
+</body>
+</html>

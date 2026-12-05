@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drop-down menus | Webship Field Station</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="vendor/bulma-0.9.4/css/bulma.min.css">
+  <script src="js/demo.js" defer></script>
+</head>
+<body>
+<nav class="navbar is-primary" role="navigation" aria-label="Main navigation">
+  <div class="navbar-brand">
+    <a class="navbar-item" href="index.html"><strong>Webship Field Station</strong></a>
+    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="mainMenu">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </a>
+  </div>
+  <div id="mainMenu" class="navbar-menu">
+    <div class="navbar-start"><a class="navbar-item" href="navbar.html">Navigation bar</a><a class="navbar-item" href="dropdown.html">Drop-down menus</a><a class="navbar-item" href="modal.html">Dialogs</a><a class="navbar-item" href="tabs.html">Tabs</a><a class="navbar-item" href="notification.html">Notifications and messages</a><a class="navbar-item" href="form.html">Forms</a><a class="navbar-item" href="pagination.html">Pagination and breadcrumb</a><a class="navbar-item" href="loading.html">Loading</a></div>
+  </div>
+</nav>
+<section class="section"><div class="container">
+<h1 class="title">Drop-down menus</h1>
+<div class="dropdown" data-output="chosen">
+  <div class="dropdown-trigger">
+    <button class="button" aria-haspopup="true" aria-expanded="false" aria-controls="tideMenu"><span>Tide</span></button>
+  </div>
+  <div class="dropdown-menu" id="tideMenu" role="menu">
+    <div class="dropdown-content">
+      <a href="#" class="dropdown-item is-active">Spring</a>
+      <a href="#" class="dropdown-item">Neap</a>
+      <a href="#" class="dropdown-item is-disabled" disabled aria-disabled="true">King tide</a>
+      <hr class="dropdown-divider">
+      <a href="#" class="dropdown-item">Slack water</a>
+    </div>
+  </div>
+</div>
+<p id="chosen" class="mt-3">Chosen: Spring</p>
+<p class="mt-6 pt-6">A menu that opens on hover, below the other one's reach:</p>
+<div class="dropdown is-hoverable mt-6">
+  <div class="dropdown-trigger">
+    <button class="button" aria-haspopup="true" aria-controls="birdMenu"><span>Birds (on hover)</span></button>
+  </div>
+  <div class="dropdown-menu" id="birdMenu" role="menu">
+    <div class="dropdown-content"><a href="#" class="dropdown-item">Curlew</a><a href="#" class="dropdown-item">Heron</a></div>
+  </div>
+</div>
+</div></section>
+</body>
+</html>

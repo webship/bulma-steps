@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Navigation bar | Webship Field Station</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="vendor/bulma-0.9.4/css/bulma.min.css">
+  <script src="js/demo.js" defer></script>
+</head>
+<body>
+<nav class="navbar is-primary" role="navigation" aria-label="Main navigation">
+  <div class="navbar-brand">
+    <a class="navbar-item" href="index.html"><strong>Webship Field Station</strong></a>
+    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="mainMenu">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </a>
+  </div>
+  <div id="mainMenu" class="navbar-menu">
+    <div class="navbar-start"><a class="navbar-item" href="navbar.html">Navigation bar</a><a class="navbar-item" href="dropdown.html">Drop-down menus</a><a class="navbar-item" href="modal.html">Dialogs</a><a class="navbar-item" href="tabs.html">Tabs</a><a class="navbar-item" href="notification.html">Notifications and messages</a><a class="navbar-item" href="form.html">Forms</a><a class="navbar-item" href="pagination.html">Pagination and breadcrumb</a><a class="navbar-item" href="loading.html">Loading</a></div>
+  </div>
+</nav>
+<section class="section"><div class="container">
+<h1 class="title">Navigation bar</h1>
+<p>The bar above collapses behind its burger on a narrow screen. A second bar, below, has a menu of its own.</p>
+<nav class="navbar is-light" role="navigation" aria-label="Station tools">
+  <div class="navbar-brand">
+    <span class="navbar-item">Tools</span>
+    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="toolsMenu">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </a>
+  </div>
+  <div id="toolsMenu" class="navbar-menu">
+    <div class="navbar-start">
+      <a class="navbar-item" href="#">Tide tables</a>
+      <a class="navbar-item" href="#">Weather log</a>
+      <div class="navbar-item has-dropdown is-hoverable">
+        <a class="navbar-link">Birds</a>
+        <div class="navbar-dropdown"><a class="navbar-item" href="#">Curlews</a><a class="navbar-item" href="#">Swifts</a></div>
+      </div>
+    </div>
+  </div>
+</nav>
+</div></section>
+</body>
+</html>
