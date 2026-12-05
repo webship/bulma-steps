@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Forms | Webship Field Station</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="vendor/bulma-1.0.4/css/bulma.min.css">
+  <script src="js/demo.js" defer></script>
+</head>
+<body>
+<nav class="navbar is-primary" role="navigation" aria-label="Main navigation">
+  <div class="navbar-brand">
+    <a class="navbar-item" href="index.html"><strong>Webship Field Station</strong></a>
+    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="mainMenu">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </a>
+  </div>
+  <div id="mainMenu" class="navbar-menu">
+    <div class="navbar-start"><a class="navbar-item" href="navbar.html">Navigation bar</a><a class="navbar-item" href="dropdown.html">Drop-down menus</a><a class="navbar-item" href="modal.html">Dialogs</a><a class="navbar-item" href="tabs.html">Tabs</a><a class="navbar-item" href="notification.html">Notifications and messages</a><a class="navbar-item" href="form.html">Forms</a><a class="navbar-item" href="pagination.html">Pagination and breadcrumb</a><a class="navbar-item" href="loading.html">Loading</a></div>
+  </div>
+</nav>
+<section class="section"><div class="container">
+<h1 class="title">Forms</h1>
+<form onsubmit="return false">
+  <div class="field">
+    <label class="label" for="observer">Observer</label>
+    <div class="control"><input class="input is-success" id="observer" type="text" value="Field Observer"></div>
+    <p class="help is-success">This name is free.</p>
+  </div>
+  <div class="field">
+    <label class="label" for="email">Email</label>
+    <div class="control"><input class="input is-danger" id="email" type="email" value="observer@"></div>
+    <p class="help is-danger">This email is not valid.</p>
+  </div>
+  <div class="field">
+    <label class="label" for="height">Tide height</label>
+    <div class="control"><input class="input" id="height" type="text" value="2.4 m"></div>
+  </div>
+  <div class="field">
+    <div class="file has-name">
+      <label class="file-label">
+        <input class="file-input" type="file" name="report" id="report" aria-label="Survey report">
+        <span class="file-cta"><span class="file-label">Survey report</span></span>
+        <span class="file-name">No file chosen</span>
+      </label>
+    </div>
+  </div>
+</form>
+</div></section>
+</body>
+</html>
