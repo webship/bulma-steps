@@ -89,7 +89,11 @@ Then(/^the alert "([^"]*)" should( not)? be dismissible$/, async function (text,
 
 /**
  * Something is loading (with "not": nothing is): a button, a control or a select with Bulma's
- * `is-loading`, or a `.loader`, drawn on the page.
+ * `is-loading`, or a `.loader`, drawn on the page. Web-first: the step waits for one to appear (with
+ * "not", for all of them to go), up to the pack's budget (`minWaitTime.page`, at least 10 seconds),
+ * never for a fixed time. A loading state shorter than the settle webship-js's own click allows the
+ * page (it waits for the page's pending timeouts) can be over before this step looks: a page's real
+ * work lasts longer than that.
  *
  * Example #1: Then I should see a loading spinner
  * Example #2: Then I should not see a loading spinner
