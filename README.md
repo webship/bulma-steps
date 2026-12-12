@@ -460,6 +460,10 @@ where the keyboard focus goes (nowhere: Bulma's script moves none), and that
 nothing animates. The steps were written from that, and are proven on Bulma
 1.0.4 and 0.9.4 (the demo site), in English, with Chromium.
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 MIT
