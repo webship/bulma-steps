@@ -2,6 +2,10 @@
 
 # bulma-steps
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship-js/bulma-steps) · [GitHub](https://github.com/webship/bulma-steps) · [Issues](https://github.com/webship/bulma-steps/issues) · [Releases](https://github.com/webship/bulma-steps/releases) · [Docs](https://webship.co/docs/webship-js/2.0.x/bulma-step-definitions) · [Webship-js](https://webship.co/docs/webship-js/2.0.x)
+<!-- links:end -->
+
 Cucumber step definitions for the components of any site that uses Bulma, for
 [webship-js](https://webship.co/docs/webship-js/2.0.x), a BDD browser
 automation harness built on Playwright and Cucumber-js.
@@ -232,8 +236,12 @@ media objects, the menu, panels, columns), and its colour themes and dark mode
 ## Install
 
 ```bash
-npm install --save-dev @webship-js/bulma-steps
+npm install --save-dev webship-js @webship-js/bulma-steps
 ```
+
+Then add its steps to `cucumber.js`, after those of webship-js, as in [From nothing to a green run](#from-nothing-to-a-green-run).
+
+In the [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x) (container-based, DDEV by default), the [`@webship.co/workspace-bulma`](https://webship.co/docs/webship-workspace/1.0.x/plugins/bulma) plugin builds a site and wires this pack into its tests: see [its Install section](https://github.com/webship/workspace-bulma#install).
 
 ## Quick start
 
@@ -268,6 +276,10 @@ Feature: The account menu
 
 Run `npx cucumber-js --dry-run` once: it reports any undefined or ambiguous
 step before a browser opens.
+
+## Users and roles
+
+None: the sites this covers have no sign-in, so no account is needed.
 
 ## Test users
 

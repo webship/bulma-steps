@@ -1,6 +1,6 @@
 {
   "name": "@webship-js/bulma-steps",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Cucumber step definitions for the components of any site that uses Bulma 1.0 (and 0.9), a plugin for webship-js (Playwright and Cucumber): dialogs (modals), drop-down menus, the navigation bar and its burger, tabs, notifications and messages, form field states, the file input, pagination, breadcrumbs, loading buttons and progress bars. Bulma ships no JavaScript: the steps read the classes and ARIA the page's own script sets, never a fixed time.",
   "main": "tests/step-definitions/bulma-helpers.js",
   "files": [
